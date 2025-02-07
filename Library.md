@@ -96,6 +96,7 @@ logging.log("This is an info message", "INFO")
 
 -- Retrieve all log entries
 local logs = logging:GetLog()
+```
 
 # Package `rbxdss`
 
