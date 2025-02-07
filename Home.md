@@ -1,6 +1,4 @@
-# BLuau
-
-Welcome to the official **BLuau** wiki! 🚀
+> Welcome to the official **BLuau** wiki! 🚀
 
 ## Overview
 BLuau is a Luau project inspired by CPython, featuring an integrated package management system.
