@@ -1,2 +1,2 @@
-- Documentation
-   - BLuau 1.0 (in development)
+- [Documentation](https://github.com/blockguard-sf/BLuau/wiki/Documentation)
+   - [BLuau 1.0 (in development)]()
