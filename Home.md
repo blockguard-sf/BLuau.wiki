@@ -5,7 +5,6 @@ Welcome! This is the official documentation for BLuau 1.0.0.
 **Documentation sections:**
 
 - [What's new in BLuau 1.0?](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-In-BLuau-1.0) — _Or [all "What's new" documents since BLuau 1.0](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-in-BLuau)_
-- [Tutorial]() — _Start here: a tour of BLuau's and features_
 - [Library reference](https://github.com/blockguard-sf/BLuau/wiki/The-BLuau-Standard-Library) — _Standard library and builtins_
 - [BLuau setup and usage]() — _How to install, configure, and use Python_
 - [FAQs]() — _Frequently asked questions (with answers!)_
