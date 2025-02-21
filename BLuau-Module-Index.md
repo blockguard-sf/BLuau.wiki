@@ -8,7 +8,7 @@
 
 ### l
 
-[logging]() – _An advanced, customizable logging system for Luau._
+[logging](https://github.com/blockguard-sf/BLuau/wiki/logging-%E2%80%94-Logging-Package-for-Luau) – _An advanced, customizable logging system for Luau._
 
 ### p
 
@@ -16,7 +16,7 @@
 
 ### r
 
-[rbxdss]() – Allows simplified and secure use of the Roblox DataStoreService service.
+[rbxdss](https://github.com/blockguard-sf/BLuau/wiki/rbxdss-%E2%80%94-DataStore-Package-for-Luau) – Allows simplified and secure use of the Roblox DataStoreService service.
 
 ### u
 
