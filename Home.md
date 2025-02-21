@@ -1,4 +1,5 @@
-# Python 3.13.2 documentation
+# BLuau 1.0 documentation
+
 Here is the official documentation for version 1.0 of BLuau.
 
 **Documentation sections:**
