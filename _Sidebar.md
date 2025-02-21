@@ -12,7 +12,7 @@
 - [Git bootcamp and cheat sheet]()
 - [Lifecycle of a pull request]()
 - [Where to get help]()
-- [Generative AI]()
+- [Generative AI](https://github.com/blockguard-sf/BLuau/wiki/Generative-AI)
 
 </details>
 
