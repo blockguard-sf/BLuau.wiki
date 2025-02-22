@@ -2,7 +2,7 @@
 
 ***  
 
-[profiler]() is a profiling package for Luau that provides tools to measure the execution times of code segments or functions. It helps developers identify performance bottlenecks by tracking the duration of operations.
+[profiler](https://github.com/blockguard-sf/BLuau/wiki/profiler-%E2%80%94-Profiler-Package-for-Luau) is a profiling package for Luau that provides tools to measure the execution times of code segments or functions. It helps developers identify performance bottlenecks by tracking the duration of operations.
 
 ### Session Management
 
