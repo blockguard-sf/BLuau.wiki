@@ -1,4 +1,4 @@
-The modules described in this chapter help you create programs. For example the [unittest]() module contains frameworks for writing unit tests that automatically test the code and verify that the expected result is produced.
+The modules described in this chapter help you create programs. For example the [unittest](https://github.com/blockguard-sf/BLuau/wiki/unittest-%E2%80%94-Testing-Framework-for-Luau) module contains frameworks for writing unit tests that automatically test the code and verify that the expected result is produced.
 
 The list of modules described in this chapter is:
 
