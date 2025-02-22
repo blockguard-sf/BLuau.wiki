@@ -20,7 +20,6 @@ Here is the official documentation for version 1.0 of BLuau.
 
 - [Reporting issues](https://github.com/blockguard-sf/BLuau/issues)
 - [License of BLuau](https://github.com/blockguard-sf/BLuau/wiki/License)
-- [Contributing to Docs](https://github.com/blockguard-sf/BLuau/wiki/Helping-with-documentation)
 - [Copyright](https://github.com/blockguard-sf/BLuau/wiki/Copyright)
 - [About the documentation](https://github.com/blockguard-sf/BLuau/wiki/About-this-documentation)
 
