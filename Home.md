@@ -4,7 +4,7 @@ Here is the official documentation for version 1.0 of BLuau.
 
 **Documentation sections:**
 
-- [What's new in BLuau 1.0?](https://github.com/blockguard-sf/BLuau/wiki/BLuau-1.0.0-documentation) — _Or [all "What's new" documents since BLuau 1.0](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-in-BLuau)_
+- [What's new in BLuau 1.0?](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-In-BLuau-1.0) — _Or [all "What's new" documents since BLuau 1.0](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-in-BLuau)_
 - [Library reference](https://github.com/blockguard-sf/BLuau/wiki/The-BLuau-Standard-Library) — _BLuau standard libraries_
 - [BLuau setup and usage](https://github.com/blockguard-sf/BLuau/wiki/BLuau-Setup-and-Usage) — _How to install, and use BLuau_
 - [Deprecations](https://github.com/blockguard-sf/BLuau/wiki/Deprecations) — _Deprecated functionality_
