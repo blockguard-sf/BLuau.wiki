@@ -1,1 +1,1 @@
-Texte
+The “What’s New in BLuau” series of essays takes tours through the most important changes between major BLuau versions. They are a “must read” for anyone wishing to stay up-to-date after a new release.
