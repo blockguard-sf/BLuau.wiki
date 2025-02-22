@@ -2,7 +2,7 @@
 
 ***  
 
-[unittest.case]() is a core component of the UnitTest package, providing a structure for defining and executing individual test cases in Luau. Each instance represents a single test with the ability to set up and tear down test conditions before and after execution.
+[unittest.case](https://github.com/blockguard-sf/BLuau/wiki/unittest.case-%E2%80%94-Defining-and-Executing-Individual-Test-Cases) is a core component of the UnitTest package, providing a structure for defining and executing individual test cases in Luau. Each instance represents a single test with the ability to set up and tear down test conditions before and after execution.
 
 ### Creating a Test Case
 
