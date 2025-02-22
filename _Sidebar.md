@@ -1,10 +1,10 @@
 # BLuau Documentation
 
-## Docs By Version
+### Docs By Version
 
 - [BLuau 1.0 (in development)](https://github.com/blockguard-sf/BLuau/wiki/BLuau-1.0.0-documentation)
 
-## The BLuau Standard Library
+### The BLuau Standard Library
 
 - [1. Introduction](https://github.com/blockguard-sf/BLuau/wiki/The-BLuau-Standard-Library)
 - [2. Data Persistence](https://github.com/blockguard-sf/BLuau/wiki/Data-Persistence)
