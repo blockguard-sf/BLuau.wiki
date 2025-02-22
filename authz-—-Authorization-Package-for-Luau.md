@@ -4,7 +4,7 @@
 
 # authz — Authorization Package for Luau
 
-[authz]() provides an authorization system for Luau, enabling role-based access control (RBAC). It assigns and manages permissions based on player roles.
+[authz](https://github.com/blockguard-sf/BLuau/wiki/authz-%E2%80%94-Authorization-Package-for-Luau) provides an authorization system for Luau, enabling role-based access control (RBAC). It assigns and manages permissions based on player roles.
 
 
 ---
