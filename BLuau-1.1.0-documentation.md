@@ -1,5 +1,3 @@
-# BLuau 1.1 documentation
-
 Here is the official documentation for version 1.1 of BLuau.
 
 **Documentation sections:**
