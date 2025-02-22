@@ -9,6 +9,7 @@
 - [1. Introduction](https://github.com/blockguard-sf/BLuau/wiki/The-BLuau-Standard-Library)
 - [2. Data Persistence](https://github.com/blockguard-sf/BLuau/wiki/Data-Persistence)
    - [2.1. rbxdss — DataStore Package for Luau](https://github.com/blockguard-sf/BLuau/wiki/rbxdss-%E2%80%94-DataStore-Package-for-Luau)
+   - [2.2 authz — Authorization Package for Luau](https://github.com/blockguard-sf/BLuau/wiki/authz-%E2%80%94-Authorization-Package-for-Luau)
 - [3. Generic Operating System Services](https://github.com/blockguard-sf/BLuau/wiki/Generic-Operating-System-Services)
    - [3.1. logging — Logging Package for Luau](https://github.com/blockguard-sf/BLuau/wiki/logging-%E2%80%94-Logging-Package-for-Luau)
 - [4. Development Tools](https://github.com/blockguard-sf/BLuau/wiki/Development-Tools)
