@@ -1,0 +1,23 @@
+# BLuau 1.1 documentation
+
+Here is the official documentation for version 1.1 of BLuau.
+
+**Documentation sections:**
+
+- [What's new in BLuau 1.1?](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-In-BLuau-1.1) — _Or [all "What's new" documents since BLuau 1.0](https://github.com/blockguard-sf/BLuau/wiki/What%E2%80%99s-New-in-BLuau)_
+- [Library reference](https://github.com/blockguard-sf/BLuau/wiki/The-BLuau-Standard-Library) — _BLuau standard libraries_
+- [BLuau setup and usage](https://github.com/blockguard-sf/BLuau/wiki/BLuau-Setup-and-Usage) — _How to install, and use BLuau_
+- [Deprecations](https://github.com/blockguard-sf/BLuau/wiki/Deprecations) — _Deprecated functionality_
+
+**Indices, glossary, and search:**
+
+- [Global module index](https://github.com/blockguard-sf/BLuau/wiki/BLuau-Module-Index) — _All modules and libraries_
+- [Complete table of contents](https://github.com/blockguard-sf/BLuau/wiki/BLuau-Documentation-contents) — _Lists all sections and subsections_
+
+**Project informations:**
+
+- [Reporting issues](https://github.com/blockguard-sf/BLuau/issues)
+- [License of BLuau](https://github.com/blockguard-sf/BLuau/wiki/History-and-License)
+- [Copyright](https://github.com/blockguard-sf/BLuau/wiki/Copyright)
+- [About the documentation](https://github.com/blockguard-sf/BLuau/wiki/About-this-documentation)
+
