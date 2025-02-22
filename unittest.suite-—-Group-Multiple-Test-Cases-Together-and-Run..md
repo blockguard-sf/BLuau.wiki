@@ -2,7 +2,7 @@
 
 ***  
 
-[unittest.suite]() is a module within the UnitTest package that allows developers to group multiple test cases and execute them as a batch. It keeps track of each test's results, indicating whether they passed or failed.
+[unittest.suite](https://github.com/blockguard-sf/BLuau/wiki/unittest.suite-%E2%80%94-Group-Multiple-Test-Cases-Together-and-Run.) is a module within the UnitTest package that allows developers to group multiple test cases and execute them as a batch. It keeps track of each test's results, indicating whether they passed or failed.
 
 
 ### Creating a TestSuite Instance
