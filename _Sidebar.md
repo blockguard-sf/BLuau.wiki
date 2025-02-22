@@ -2,7 +2,8 @@
 
 ### Docs By Version
 
-- [BLuau 1.0 (in development)](https://github.com/blockguard-sf/BLuau/wiki/BLuau-1.0.0-documentation)
+- [BLuau 1.1 (in development)](https://github.com/blockguard-sf/BLuau/wiki/BLuau-1.1.0-documentation)
+- [BLuau 1.0 (stable)](https://github.com/blockguard-sf/BLuau/wiki/BLuau-1.0.0-documentation)
 
 ### The BLuau Standard Library
 
