@@ -1,7 +1,7 @@
 **Editors**: KDUser12
 
 This article explains the new features of Bluau 1.0. Bluau 1.0 was released on February 20, 2025. 
-For more details, check the [changelog]().
+For more details, check the [changelog](https://github.com/blockguard-sf/BLuau/blob/master/CHANGELOG/1.0.md).
 
 ## Summary – Release Highlights
 
