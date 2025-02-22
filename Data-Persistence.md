@@ -4,3 +4,4 @@ The different modules linked to RbxDSS support any type of data formats and use 
 The list of modules described in this chapter is:
 
 - [rbxdss — DataStore Package for Luau](https://github.com/blockguard-sf/BLuau/wiki/rbxdss-%E2%80%94-DataStore-Package-for-Luau)
+- [authz — Authorization Package for Luau](https://github.com/blockguard-sf/BLuau/wiki/authz-%E2%80%94-Authorization-Package-for-Luau)
