@@ -2,7 +2,7 @@
 
 ***  
 
-[unittest.loader]() is a module within the UnitTest package responsible for dynamically loading test cases from a given module. It scans a module for functions whose names start with `"test_"` and groups them into a TestSuite.
+[unittest.loader](https://github.com/blockguard-sf/BLuau/wiki/unittest.loader-%E2%80%94-Dynamically-loading-test-cases) is a module within the UnitTest package responsible for dynamically loading test cases from a given module. It scans a module for functions whose names start with `"test_"` and groups them into a TestSuite.
 
 
 ### Creating a TestLoader Instance
