@@ -2,7 +2,7 @@
 
 ***
 
-[UnitTest]() is a simple and efficient testing framework for Luau.
+[UnitTest](https://github.com/blockguard-sf/BLuau/wiki/unittest-%E2%80%94-Testing-Framework-for-Luau) is a simple and efficient testing framework for Luau.
 It allows developers to write structured test cases, organize them into test suites, and execute them to validate code functionality.
 
 ##### unittest:**run**(_testInput, verbose_)
