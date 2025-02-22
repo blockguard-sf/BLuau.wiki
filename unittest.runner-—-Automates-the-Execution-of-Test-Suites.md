@@ -2,7 +2,7 @@
 
 ***  
 
-[unittest.runner]() is a module within the UnitTest package that automates the execution of test suites, tracks the number of passed and failed tests, and displays the results in a structured format.
+[unittest.runner](https://github.com/blockguard-sf/BLuau/wiki/unittest.runner-%E2%80%94-Automates-the-Execution-of-Test-Suites) is a module within the UnitTest package that automates the execution of test suites, tracks the number of passed and failed tests, and displays the results in a structured format.
 
 ### Creating a TestRunner Instance
 
